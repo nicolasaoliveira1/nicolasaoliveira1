@@ -1,9 +1,9 @@
 # Nicolas de Almeida Oliveira - Desenvolvedor Full Stack
 
--  Desenvolvedor no [Diet Copilot](https://dietcopilot.com.br), SaaS de nutrição clínica com assistente de IA (FastAPI, Next.js, PostgreSQL)
 -  Construo e mantenho o Zelo, sistema de gestão fiscal usado diariamente em produção
 -  Programando em Python, TypeScript/JavaScript e SQL no dia a dia
 -  Orquestrando agentes de IA (Claude/Codex) no fluxo de desenvolvimento, buscando produtividade e qualidade de código.
+-  Fui desenvolvedor no [Diet Copilot](https://dietcopilot.com.br), SaaS de nutrição clínica com assistente de IA (FastAPI, Next.js, PostgreSQL)
 
 ## Projetos
 
